@@ -1,0 +1,7 @@
+{
+  "name": "RotaCerta",
+  "description": "Hub profissional de entregas SaaS conectando empresas e motoboys com gestão de pedidos e assinaturas.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
